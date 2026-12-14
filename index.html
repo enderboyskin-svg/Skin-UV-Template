@@ -5,15 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Pixelify+Sans:wght@400;700&display=swap">
 <style>
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
---bg:#e6e3dc;--sf:#f4f2ec;--bd:#bdbab3;--tx:#3a3835;--mu:#55524b;--mint:#9be5cb;--mint2:#6fd3b0;--ring:#7ff0c8;--dis:#c7c4be;--ok:#a8e6d2;--sh1:#fffc;--sh2:#0003}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#26241f;--sf:#34312b;--bd:#57534a;--tx:#ece8de;--mu:#cfcabd;--mint:#5fbf9f;--mint2:#7fe0be;--ring:#7ff0c8;--dis:#4a463f;--ok:#3f7f69;--sh1:#ffffff14;--sh2:#0008}}
-:root[data-theme="dark"]{--bg:#26241f;--sf:#34312b;--bd:#57534a;--tx:#ece8de;--mu:#cfcabd;--mint:#5fbf9f;--mint2:#7fe0be;--ring:#7ff0c8;--dis:#4a463f;--ok:#3f7f69;--sh1:#ffffff14;--sh2:#0008}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#ececec;--sf:#fafafa;--bd:#161616;--tx:#0a0a0a;--mu:#3d3d3d;--mint:#111;--mint2:#000;--ring:#00000066;--dis:#dcdcdc;--ok:#111;--on:#fff;--sh1:#fffc;--sh2:#0003;--g1:#f6f6f6;--g2:#cfcfcf;--g3:#ffffff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c0c0c;--sf:#1a1a1a;--bd:#e6e6e6;--tx:#f5f5f5;--mu:#c4c4c4;--mint:#f2f2f2;--mint2:#fff;--ring:#ffffff66;--dis:#2c2c2c;--ok:#f2f2f2;--on:#0a0a0a;--sh1:#ffffff14;--sh2:#000a;--g1:#0a0a0a;--g2:#303030;--g3:#141414}}
+:root[data-theme="dark"]{--bg:#0c0c0c;--sf:#1a1a1a;--bd:#e6e6e6;--tx:#f5f5f5;--mu:#c4c4c4;--mint:#f2f2f2;--mint2:#fff;--ring:#ffffff66;--dis:#2c2c2c;--ok:#f2f2f2;--on:#0a0a0a;--sh1:#ffffff14;--sh2:#000a;--g1:#0a0a0a;--g2:#303030;--g3:#141414}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
-body{-webkit-font-smoothing:none;font-smooth:never;margin:0;color:var(--tx);font:700 17px/1.3 'Pixelify Sans',ui-monospace,Menlo,Consolas,monospace;background:var(--bg) repeating-linear-gradient(0deg,#0000 0 3px,#0000000a 3px 4px)}
+body{-webkit-font-smoothing:none;font-smooth:never;margin:0;color:var(--tx);font:700 17px/1.3 'Pixelify Sans',ui-monospace,Menlo,Consolas,monospace;background:repeating-linear-gradient(0deg,#0000 0 3px,#00000010 3px 4px),linear-gradient(125deg,var(--g1),var(--g2),var(--g3),var(--g1));background-size:auto,320% 320%;background-attachment:fixed;animation:drift 22s ease-in-out infinite;min-height:100vh}
+@keyframes drift{0%{background-position:0 0,0% 50%}50%{background-position:0 0,100% 50%}100%{background-position:0 0,0% 50%}}
+@media (prefers-reduced-motion:reduce){body,.tb{animation:none}}
 main{max-width:1000px;margin:0 auto;padding:18px 14px 48px}
 .win{background:var(--sf);border:2px solid var(--bd);border-radius:14px;box-shadow:8px 8px 0 var(--sh2),inset 2px 2px 0 var(--sh1);overflow:hidden}
-.tb{display:flex;justify-content:space-between;padding:8px 14px;background:var(--mint);color:#23332d;font:11px 'Press Start 2P',monospace;border-bottom:2px solid var(--bd)}
+.tb{display:flex;justify-content:space-between;padding:8px 14px;background:linear-gradient(90deg,var(--mint),var(--g2),var(--mint));background-size:250% 100%;animation:bar 14s ease-in-out infinite;color:var(--on);font:11px 'Press Start 2P',monospace;border-bottom:2px solid var(--bd)}
+@keyframes bar{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
 .in{padding:18px}
 h1{font:20px/1.4 'Press Start 2P',monospace;margin:0 0 8px;letter-spacing:-1px}
 h2{font:12px 'Press Start 2P',monospace;margin:28px 0 12px}p{margin:0;color:var(--mu)}
@@ -24,16 +26,16 @@ select{border-radius:12px;box-shadow:inset 2px 2px 0 var(--sh2)}
 button:hover,label.b:hover{border-color:var(--mint2);box-shadow:0 3px 0 var(--sh2),0 0 0 3px var(--ring)}
 button:active{transform:translateY(2px);box-shadow:inset 0 2px 0 var(--sh2)}
 button:focus-visible,select:focus-visible{outline:3px solid var(--ring);outline-offset:1px}
-button.p{background:var(--mint);color:#1f2f29;border-color:var(--mint2)}
+button.p{background:var(--mint);color:var(--on);border-color:var(--mint2)}
 .seg{display:inline-flex;background:var(--dis);border:2px solid var(--bd);border-radius:999px;padding:3px;box-shadow:inset 2px 2px 0 var(--sh2)}
-.seg button{border:0;background:none;box-shadow:none;padding:2px 14px}.seg button.on{background:var(--mint);color:#1f2f29;box-shadow:0 2px 0 var(--sh2);outline:0}
+.seg button{border:0;background:none;box-shadow:none;padding:2px 14px}.seg button.on{background:var(--mint);color:var(--on);box-shadow:0 2px 0 var(--sh2);outline:0}
 #uv{width:100%;max-width:900px;aspect-ratio:1;image-rendering:pixelated;display:block;margin:16px auto 0;border:2px solid var(--bd);border-radius:12px;box-shadow:inset 3px 3px 0 var(--sh2);background:repeating-conic-gradient(#8883 0 25%,#0000 0 50%) 0 0/16px 16px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
 .t{background:var(--sf);border:2px solid var(--bd);border-radius:16px;padding:8px;text-align:center;font-size:16px;box-shadow:0 4px 0 var(--bd),0 8px 0 var(--sh2)}
 .t .v{height:110px;display:flex;align-items:center;justify-content:center;background:repeating-conic-gradient(#8883 0 25%,#0000 0 50%) 0 0/12px 12px;border-radius:10px;margin-bottom:6px;box-shadow:inset 2px 2px 0 var(--sh2)}
-.t canvas{max-width:100%;max-height:100%;image-rendering:pixelated}.t small{color:var(--mu);display:block;font-size:14px}.t button{margin-top:6px;width:100%;padding:2px 8px;background:var(--mint);border-color:var(--mint2);color:#1f2f29}
-#st{margin-top:12px;min-height:30px;padding:2px 14px;border-radius:999px;background:var(--ok);color:#1f2f29;display:none}#st:not(:empty){display:inline-block}
-.drop{display:block;text-align:center;padding:22px 14px;border:3px dashed var(--bd);border-radius:18px;background:var(--sf);cursor:pointer;box-shadow:inset 2px 2px 0 var(--sh2)}.drop b{display:block;font:12px 'Press Start 2P',monospace;margin-bottom:8px}.drop small{color:var(--mu);font-size:15px}.drop:hover,.drop.hot{border-color:var(--mint2);background:var(--mint);color:#1f2f29}.drop.hot small,.drop:hover small{color:#1f2f29}
+.t canvas{max-width:100%;max-height:100%;image-rendering:pixelated}.t small{color:var(--mu);display:block;font-size:14px}.t button{margin-top:6px;width:100%;padding:2px 8px;background:var(--mint);border-color:var(--mint2);color:var(--on)}
+#st{margin-top:12px;min-height:30px;padding:2px 14px;border-radius:999px;background:var(--ok);color:var(--on);display:none}#st:not(:empty){display:inline-block}
+.drop{display:block;text-align:center;padding:22px 14px;border:3px dashed var(--bd);border-radius:18px;background:var(--sf);cursor:pointer;box-shadow:inset 2px 2px 0 var(--sh2)}.drop b{display:block;font:12px 'Press Start 2P',monospace;margin-bottom:8px}.drop small{color:var(--mu);font-size:15px}.drop:hover,.drop.hot{border-color:var(--mint2);background:var(--mint);color:var(--on)}.drop.hot small,.drop:hover small{color:var(--on)}
 .lg{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;justify-content:center}.lg span{white-space:nowrap;display:inline-flex;align-items:center;gap:6px;padding:2px 12px 2px 5px;border:2px solid var(--bd);border-radius:999px;background:var(--sf);font-size:15px}.lg i{width:20px;height:20px;border:2px solid #0007;display:inline-block}
 </style></head><body><main><div class="win"><div class="tb"><span>&#9632; SKIN_UV.EXE</span><span>_ &#9633; X</span></div><div class="in">
 <h1>Skin UV Template 4K</h1>
@@ -42,7 +44,7 @@ button.p{background:var(--mint);color:#1f2f29;border-color:var(--mint2)}
 <label class="drop" id="drop" for="up"><b>Drop your skin here</b><small>Drag a 64x64 PNG into this box, or click to choose a file</small></label>
 <div class="row" style="margin-top:12px">
 <label class="b">Choose skin file<input id="up" type="file" accept="image/png" hidden></label>
-<select id="sc"><option value="64">4096 x 4096 (64x, even pixels)</option><option value="62.5">4000 x 4000 (62.5x)</option></select>
+<select id="sc"><option value="1">64 x 64 (1x, original size)</option><option value="2">128 x 128 (2x)</option><option value="64" selected>4096 x 4096 (64x, even pixels)</option><option value="62.5">4000 x 4000 (62.5x)</option></select>
 <select id="am"><option value="3">Slim arms (Alex, 3 px)</option><option value="4">Classic arms (Steve, 4 px)</option></select>
 </div>
 <div class="row" style="margin-top:12px">
@@ -81,6 +83,7 @@ function tpl(size,skin,alpha){const c=document.createElement('canvas');c.width=c
   const X=Math.floor(r[0]*k),Y=Math.floor(r[1]*k),W=Math.floor((r[0]+r[2])*k)-X,H=Math.floor((r[1]+r[3])*k)-Y,t=Math.max(2,Math.round(k*.3));
   g.fillStyle='#ffffff55';g.fillRect(X,Y,W,t);g.fillRect(X,Y,t,H);
   g.fillStyle='#000000aa';g.fillRect(X,Y+H-t,W,t);g.fillRect(X+W-t,Y,t,H);
+  if(k<8)return;
   const fs=Math.max(8,k*.9),L=r[2]*k*.94,o=Math.max(1,fs/8);
   g.save();g.translate((r[0]+r[2]/2)*k,(r[1]+r[3]/2)*k);
   g.font=`bold ${fs}px 'Pixelify Sans',monospace`;g.textAlign='center';g.textBaseline='middle';

@@ -5,9 +5,9 @@ A single-page tool for Minecraft skin artists. Drop in a 64x64 skin and get ever
 - Labeled UV guide with a distinct color for each of the 12 body parts (head, hat, body, jacket, arms, sleeves, legs, pants)
 - Cuts a skin into 72 faces (top, bottom, right, front, left, back for each part)
 - Downloads each face as a PNG, everything as a ZIP, or a layered PSD (one group per part, one layer per face, plus a hidden UV guide layer)
-- Output size: 4096x4096 (64x, perfectly even pixels) or 4000x4000 (62.5x, pixels are slightly uneven because 4000 is not a multiple of 64)
+- Output size: 64x64 (1x), 128x128 (2x), 4096x4096 (64x, perfectly even pixels) or 4000x4000 (62.5x, pixels are slightly uneven because 4000 is not a multiple of 64). At 64x64 and 128x128 the labels are left off the template PNG because the text would be unreadable at that size
 - Slim (Alex) and classic (Steve) arms, detected automatically when a skin is loaded
-- Runs entirely in your browser. Your skin is never uploaded anywhere.
+- Black and white interface with a slow, subtle animated gradient (switches with your light or dark system setting, and stops if you prefer reduced motion). Runs entirely in your browser. Your skin is never uploaded anywhere.
 
 ## Use it
 
